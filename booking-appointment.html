@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DarElite - Appointment Booking</title>
+    <link rel="shortcut icon" href="visuals/favicon.ico" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        min-height: 100vh;
+      }
+
+      .booking-wrapper {
+        background: url("visuals/h1.jpeg") no-repeat center center;
+        background-size: cover;
+        min-height: 100vh;
+        padding: 8px;
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .booking-container {
+        max-width: 900px;
+        width: 100%;
+        background: #1b1b32ce;
+        border-radius: 12px;
+        padding: 5px 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      .booking-container p {
+        color: hsla(44, 88%, 70%, 0.882);
+        font-size: 30px;
+        font-weight: bold;
+        width: 100%;
+        text-align: center;
+        margin: 10px 0;
+      }
+
+      iframe {
+        width: 100%;
+        height: 580px;
+        border-radius: 8px;
+        border: solid 1px transparent;
+        display: none;
+      }
+
+      #iframe-loader {
+        width: 100%;
+        height: 580px;
+        background: url("visuals/DarElite_Logo_HighRes.png") no-repeat center
+          center;
+        background-color: #1b1b32;
+        background-size: cover;
+        border-radius: 8px;
+        border: solid transparent 1px;
+        display: flex;
+        justify-content: center;
+        align-items: end;
+        text-transform: capitalize;
+      }
+
+      #iframe-loader #loading-text {
+        margin-bottom: 7.5%;
+        color: hsla(44, 88%, 70%, 0.882);
+        font-size: 2.4rem;
+        font-weight: bold;
+      }
+
+      .links {
+        margin-top: 15px;
+        text-align: center;
+      }
+
+      .links a {
+        text-decoration: none;
+        color: #dfbd57;
+        margin: 0 5px;
+        font-size: 25px;
+        font-weight: bold;
+        transition: transform 0.3s ease, color 0.3s ease;
+      }
+
+      @media (max-height: 650px) {
+        .booking-wrapper {
+          align-items: flex-start;
+          padding-top: 20px;
+          padding-bottom: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="booking-wrapper">
+      <div class="booking-container">
+        <p>Book an Appointment</p>
+        <div id="iframe-loader">
+          <p id="loading-text">Loading Booking Form</p>
+        </div>
+        <iframe
+          id="booking-iframe"
+          src="https://darelite.zohobookings.com/portal-embed#/4753287000000055002"
+          allowfullscreen
+          style="display: none"
+          onload="document.getElementById('iframe-loader').style.display='none'; document.getElementById('booking-iframe').style.display='block';"
+        ></iframe>
+        <div class="links">
+          <a href="tel:+966597900000">Contact us : +966597900000</a>
+          <a href="https://www.x.com/dareliteksa/" target="_blank"
+            ><i class="ph ph-x-logo"></i
+          ></a>
+          <a href="https://wa.me/966597900000" target="_blank"
+            ><i class="ph ph-whatsapp-logo"></i
+          ></a>
+          <a href="https://www.instagram.com/dareliteksa/" target="_blank"
+            ><i class="ph ph-instagram-logo"></i
+          ></a>
+          <a href="mailto:info@darelite.com" target="_blank"
+            ><i class="ph ph-envelope-simple"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/darelite-real-estate-232673383?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+            target="_blank"
+            ><i class="ph ph-linkedin-logo"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+    <script>
+      const loadingText = document.getElementById("loading-text");
+      let dotCount = 0;
+
+      const interval = setInterval(() => {
+        dotCount = (dotCount % 3) + 1;
+        loadingText.textContent =
+          "Loading Booking Form" + " . ".repeat(dotCount);
+      }, 500);
+
+      const iframe = document.getElementById("booking-iframe");
+      const loader = document.getElementById("iframe-loader");
+
+      let iframeLoaded = false;
+      let minDelayPassed = false;
+
+      setTimeout(() => {
+        minDelayPassed = true;
+        if (iframeLoaded) {
+          showIframe();
+        }
+      }, 3500);
+
+      iframe.onload = () => {
+        iframeLoaded = true;
+        if (minDelayPassed) {
+          showIframe();
+        }
+      };
+
+      function showIframe() {
+        clearInterval(interval);
+        loader.style.display = "none";
+        iframe.style.display = "block";
+      }
+    </script>
+  </body>
+</html>
