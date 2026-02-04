@@ -14,23 +14,23 @@ body {
 
 ::-webkit-scrollbar {
   width: 5px;
-  background: linear-gradient(lightgray, #4a5a6a);
+  background: linear-linear(lightgray, #4a5a6a);
 }
 
 ::-webkit-scrollbar-track {
   width: 5px;
-  background: linear-gradient(lightgray, #4a5a6a);
+  background: linear-linear(lightgray, #4a5a6a);
   border-radius: 6px;
   margin-block: 5px;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(transparent, hsl(45, 80%, 55%));
+  background: linear-linear(transparent, hsl(45, 80%, 55%));
   border-radius: 6px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(transparent, hsl(30, 100%, 50%));
+  background: linear-linear(transparent, hsl(30, 100%, 50%));
 }
 
 #main {
@@ -130,42 +130,42 @@ body {
 }
 
 .slide1 {
-  background-image: url('visuals/h1.jpeg');
+  background-image: url("visuals/h1.jpeg");
   animation-delay: 0s;
 }
 
 .slide2 {
-  background-image: url('visuals/h2.jpeg');
+  background-image: url("visuals/h2.jpeg");
   animation-delay: 4s;
 }
 
 .slide3 {
-  background-image: url('visuals/h3.png');
+  background-image: url("visuals/h3.png");
   animation-delay: 8s;
 }
 
 .slide4 {
-  background-image: url('visuals/h4.png');
+  background-image: url("visuals/h4.png");
   animation-delay: 12s;
 }
 
 .slide5 {
-  background-image: url('visuals/h5.jpeg');
+  background-image: url("visuals/h5.jpeg");
   animation-delay: 16s;
 }
 
 .slide6 {
-  background-image: url('visuals/h6.jpeg');
+  background-image: url("visuals/h6.jpeg");
   animation-delay: 20s;
 }
 
 .slide7 {
-  background-image: url('visuals/h7.jpeg');
+  background-image: url("visuals/h7.jpeg");
   animation-delay: 24s;
 }
 
 .slide8 {
-  background-image: url('visuals/h8.jpeg');
+  background-image: url("visuals/h8.jpeg");
   animation-delay: 28s;
 }
 
@@ -190,7 +190,6 @@ body {
     opacity: 0;
   }
 }
-
 
 .page1 .overlay {
   position: absolute;
@@ -372,7 +371,6 @@ body {
 
   html[lang="ar"] .page1 .right button {
     margin-top: 80%;
-
   }
 
   html[lang="en"] .page1 .right button {
@@ -423,7 +421,6 @@ body {
 
   html[lang="ar"] .page1 .right button {
     margin-top: 85%;
-
   }
 
   html[lang="en"] .page1 .right button {
@@ -639,7 +636,7 @@ body {
   /* background-color: hsl(240, 30%, 15%); */
   /* background-color: hsl(0, 0%, 98%); */
   /* background-color: hsl(30, 30%, 40%); */
-  /* background: linear-gradient(to right, hsl(30, 80%, 20%), hsl(44, 80%, 66%), hsl(60, 80%, 70%)); */
+  /* background: linear-linear(to right, hsl(30, 80%, 20%), hsl(44, 80%, 66%), hsl(60, 80%, 70%)); */
   border: 1px solid rgba(246, 201, 85, 0.35);
   border-radius: 8px;
   padding: 20px;
@@ -748,7 +745,6 @@ body {
     flex-direction: column;
     gap: 25px;
     align-items: stretch;
-
   }
 
   .service-card {
@@ -801,7 +797,6 @@ body {
   }
 }
 
-
 .page3 {
   width: 100%;
   min-height: 100vh;
@@ -810,7 +805,6 @@ body {
   overflow: auto;
   display: flex;
   flex-direction: column;
-
 }
 
 .page3 h1 {
@@ -1339,7 +1333,6 @@ body {
   }
 }
 
-
 .achievement-section {
   background-color: hsl(43, 100%, 94.5%);
   width: 100%;
@@ -1366,7 +1359,6 @@ body {
   margin: 0 auto;
   text-align: center;
   color: #1b1b32;
-  ;
 }
 
 .achievement-section .card-grid {
@@ -1977,11 +1969,9 @@ body {
   .page5 .bottom form .call-us i.ph {
     font-size: 1.5rem;
   }
-
 }
 
 @media (max-width: 480px) {
-
   .page5 .top {
     font-size: 2rem;
     padding: 5px 15px;
@@ -2065,7 +2055,6 @@ body {
     font-size: 1.2rem;
   }
 }
-
 
 footer {
   width: 100%;
